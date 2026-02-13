@@ -293,19 +293,6 @@ def image():
                 status = "HEALTHY SKIN"
                 print("The predicted image of the healthy skin is  with a accuracy of {} %".format(model_out[9]*100))
                 accuracy="The predicted image of the healthy skin is with a accuracy of {}%".format(model_out[9]*100)
-                
-        
-
-            
-            
-            
-
-           
-                
-           
-               
-                
-            
 
         return render_template('results.html', str_label=str_label,status=status,accuracy=accuracy,Diet=diet,Dietplan1=diet1,symptons=sys,symptons1=sys1,ImageDisplay="http://127.0.0.1:5000/static/images/"+fileName,ImageDisplay1="http://127.0.0.1:5000/static/gray.jpg",ImageDisplay2="http://127.0.0.1:5000/static/edges.jpg",ImageDisplay3="http://127.0.0.1:5000/static/threshold.jpg")
        
@@ -317,3 +304,5 @@ def image():
 
 if __name__ == "__main__":
     app.run(debug=True)
+#debug=True is used to automatically reload the application whenever changes are made to the code, making it easier to test and develop the application.
+#developing environment.
